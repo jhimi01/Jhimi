@@ -103,7 +103,7 @@ const Projects = () => {
             justifyContent: "center",
             flexShrink: 0,
             zIndex: 10,
-            paddingLeft: "2rem",
+            // paddingLeft: "2rem",
           }}
         >
           <h2
