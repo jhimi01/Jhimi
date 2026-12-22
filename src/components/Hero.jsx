@@ -48,7 +48,7 @@ const Hero = ({ runAnimation, onOpenMenu }) => {
       style={{
         minHeight: "100vh",
         display: "flex",
-        alignItems: "center",
+        // alignItems: "center",
       }}
     >
       <div className="hero-grid" style={{ position: "relative" }}>
