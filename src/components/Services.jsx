@@ -17,7 +17,7 @@ const services = [
     id: "02",
     title: "Web Development",
     description: "Building high-performance, responsive websites using modern frameworks and best practices.",
-    features: ["React / Next.js", "Clean Code", "SEO Optimized"],
+    features: ["Wordpress", "React / Next.js", "Clean Code", "SEO Optimized"],
   },
   {
     id: "03",
