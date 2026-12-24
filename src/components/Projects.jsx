@@ -192,7 +192,7 @@ const Projects = () => {
               style={{
                 width: "100%",
                 maxWidth: "380px",
-                minHeight: "600px",
+                minHeight: "550px",
                 backgroundColor: "rgba(255, 255, 255, 0.85)",
                 backdropFilter: "blur(10px)",
                 borderRadius: "10px",
