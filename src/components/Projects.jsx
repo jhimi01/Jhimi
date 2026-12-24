@@ -190,8 +190,8 @@ const Projects = () => {
             <div
               key={index}
               style={{
-                width: "27vw",
-                minWidth: "380px",
+                width: "100%",
+                maxWidth: "380px",
                 height: "90vh",
                 backgroundColor: "rgba(255, 255, 255, 0.85)",
                 backdropFilter: "blur(10px)",
