@@ -209,7 +209,7 @@ const ExperienceEducation = () => {
 
       <div className="container exp-inner">
         <header className="exp-header">
-          <p className="exp-eyebrow exp-reveal">04 / BACKGROUND</p>
+          <p className="exp-eyebrow exp-reveal">05 / BACKGROUND</p>
           <h2 id="exp-heading" className="exp-heading exp-reveal">
             Experience <span className="exp-accent">&amp;</span> Education
             <span className="exp-accent">.</span>

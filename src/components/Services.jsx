@@ -125,7 +125,7 @@ const Services = () => {
               marginBottom: "1rem",
             }}
           >
-            03 / EXPERTISE
+            04 / EXPERTISE
           </p>
           <h2
             style={{
