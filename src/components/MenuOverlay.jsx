@@ -87,8 +87,9 @@ const MenuOverlay = ({ isOpen, onClose }) => {
 
   const menuItems = [
     { num: "01.", text: "About", href: "#about" },
-    { num: "02.", text: "Projects", href: "#projects" },
-    { num: "03.", text: "Contact", href: "#contact" },
+    { num: "02.", text: "Experience", href: "#experience" },
+    { num: "03.", text: "Projects", href: "#projects" },
+    { num: "04.", text: "Contact", href: "#contact" },
   ];
 
   return (
